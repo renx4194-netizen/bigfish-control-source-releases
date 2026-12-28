@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bigfish source release manifest v1",
+  "type": "object",
+  "required": ["schemaVersion", "channel", "packageName", "certificateSha256", "enabled"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "channel": {"const": "source-stable"},
+    "packageName": {"const": "local.bigfish.car.independent"},
+    "certificateSha256": {"const": "f9c9d7d8939a992a89c60f5be6e685ad5c0e8ade4974f81464b96d98c104bcae"},
+    "enabled": {"type": "boolean"},
+    "versionCode": {"type": "integer", "minimum": 1, "maximum": 2100000000},
+    "versionName": {"type": "string", "minLength": 1, "maxLength": 64},
+    "apkUrl": {"type": "string", "pattern": "^https://github\\.com/renx4194-netizen/bigfish-control-source-releases/releases/download/[^?#%]+\\.apk$"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "size": {"type": "integer", "minimum": 1, "maximum": 314572800},
+    "minSdk": {"type": "integer", "minimum": 21, "maximum": 1000},
+    "minUpdaterApi": {"type": "integer", "minimum": 1, "maximum": 1000},
+    "moduleApi": {"type": "integer", "minimum": 1, "maximum": 1000},
+    "modules": {"type": "array", "minItems": 1, "maxItems": 100, "items": {"$ref": "#/$defs/module"}},
+    "changelog": {"type": "string", "maxLength": 16000}
+  },
+  "if": {"properties": {"enabled": {"const": true}}},
+  "then": {"required": ["versionCode", "versionName", "apkUrl", "sha256", "size", "minSdk", "moduleApi", "modules"]},
+  "$defs": {
+    "module": {
+      "type": "object",
+      "required": ["id", "version", "api", "requires"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"},
+        "name": {"type": "string", "maxLength": 80},
+        "version": {"type": "string", "minLength": 1, "maxLength": 64},
+        "api": {"type": "integer", "minimum": 1, "maximum": 1000},
+        "required": {"type": "boolean"},
+        "requires": {"type": "array", "items": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"}}
+      }
+    }
+  }
+}

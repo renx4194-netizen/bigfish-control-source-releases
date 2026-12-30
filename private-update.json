@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "channel": "source-stable",
+  "enabled": true,
+  "versionCode": 1171,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-private-apks/releases/download/source-1.0-1171/bigfish-source-1.0-1171.apk",
+  "sha256": "56d67ea0952a24aad2d41fba19e5e87cef6a519673f43f8147b1694f4e2f5ecb",
+  "size": 16855310,
+  "packageName": "local.bigfish.car.independent",
+  "certificateSha256": "f9c9d7d8939a992a89c60f5be6e685ad5c0e8ade4974f81464b96d98c104bcae",
+  "minSdk": 25,
+  "minUpdaterApi": 1,
+  "moduleApi": 1,
+  "modules": [
+    {
+      "id": "vehicle-core",
+      "name": "车辆核心",
+      "version": "1.0",
+      "api": 1,
+      "required": true,
+      "requires": []
+    },
+    {
+      "id": "vehicle-home",
+      "name": "主题与车辆首页",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "vehicle-status",
+      "name": "胎压与车况",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "dashboard-widget",
+      "name": "桌面小部件外观",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "trip-recording",
+      "name": "行程与定位记录",
+      "version": "1.1",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "route-map",
+      "name": "高德地图与实录轨迹",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "trip-recording"
+      ]
+    },
+    {
+      "id": "ble-scan-recovery",
+      "name": "蓝牙扫描恢复",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "trip-transfer",
+      "name": "行程备份与迁移",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "trip-recording"
+      ]
+    },
+    {
+      "id": "app-update",
+      "name": "软件更新",
+      "version": "1.1",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "local-help",
+      "name": "本地帮助",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "diagnostics",
+      "name": "诊断导出",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-core"
+      ]
+    },
+    {
+      "id": "appearance-255",
+      "name": "255 日夜界面",
+      "version": "1.0",
+      "api": 1,
+      "required": false,
+      "requires": [
+        "vehicle-home"
+      ]
+    }
+  ],
+  "changelog": "请先在浏览器登录有下载权限的 GitHub 账号。详细更新记录见私有发布页。"
+}

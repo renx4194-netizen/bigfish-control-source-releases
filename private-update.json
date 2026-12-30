@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "channel": "source-stable",
   "enabled": true,
-  "versionCode": 1171,
+  "versionCode": 1174,
   "versionName": "1.0",
-  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-private-apks/releases/download/source-1.0-1171/bigfish-source-1.0-1171.apk",
-  "sha256": "56d67ea0952a24aad2d41fba19e5e87cef6a519673f43f8147b1694f4e2f5ecb",
+  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-private-apks/releases/download/source-1.0-1174/bigfish-source-1.0-1174.apk",
+  "sha256": "e2f3326867b23a395c0270d09dd81a77021f70d2a8a7a1c2fc4399ed2bffcb95",
   "size": 16855310,
   "packageName": "local.bigfish.car.independent",
   "certificateSha256": "f9c9d7d8939a992a89c60f5be6e685ad5c0e8ade4974f81464b96d98c104bcae",
@@ -16,7 +16,7 @@
     {
       "id": "vehicle-core",
       "name": "车辆核心",
-      "version": "1.0",
+      "version": "1.1",
       "api": 1,
       "required": true,
       "requires": []
@@ -24,7 +24,7 @@
     {
       "id": "vehicle-home",
       "name": "主题与车辆首页",
-      "version": "1.0",
+      "version": "1.1",
       "api": 1,
       "required": false,
       "requires": [
@@ -34,7 +34,7 @@
     {
       "id": "vehicle-status",
       "name": "胎压与车况",
-      "version": "1.0",
+      "version": "1.1",
       "api": 1,
       "required": false,
       "requires": [
@@ -54,7 +54,7 @@
     {
       "id": "trip-recording",
       "name": "行程与定位记录",
-      "version": "1.1",
+      "version": "1.3",
       "api": 1,
       "required": false,
       "requires": [
@@ -124,7 +124,7 @@
     {
       "id": "appearance-255",
       "name": "255 日夜界面",
-      "version": "1.0",
+      "version": "1.1",
       "api": 1,
       "required": false,
       "requires": [

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "source-stable",
   "enabled": true,
-  "versionCode": 1179,
+  "versionCode": 1180,
   "versionName": "1.0",
-  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-source-releases/releases/download/source-1.0-1179/bigfish-source-1.0-1179.apk",
-  "sha256": "7a9d0328e109acd006efe99a47619d3feb9bfdeb1ba9d91219720fb53874ffc3",
-  "size": 53886396,
+  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-source-releases/releases/download/source-1.0-1180/bigfish-source-1.0-1180.apk",
+  "sha256": "5976eac325ebea5d93db99b7239723c80f4c6a88b36cee06a41c7aac27520230",
+  "size": 53976511,
   "packageName": "local.bigfish.car.independent",
   "certificateSha256": "f9c9d7d8939a992a89c60f5be6e685ad5c0e8ade4974f81464b96d98c104bcae",
   "minSdk": 25,
@@ -132,5 +132,5 @@
       ]
     }
   ],
-  "changelog": "安装包改放在既有公开发布仓库，1179 起下载无需 GitHub 登录；旧版需覆盖迁移一次。\r\n行程轨迹接入高德 Android SDK，Android Key 独立保存；加入不写入行程的地图试用入口。\r\n下拉刷新改为画面跟手、松手触发和回弹，页面进入加入轻量动效，支持减少动态效果。\r\n控车栏支持鼠标直接拖动，移动取消长按，拖动结束不发送控车指令。\r\n定位标记改为小号蓝色箭头，温度、每日行程及蓝牙判定曲线增加分档颜色。\r\n签到改为月历展示日期，签到结果仍以签到记录为准，临时下车和预约充电同排，预约设置点击展开。\r\n账号页移除蓝牙钥匙登录卡片，钥匙管理和纯云端指令设置统一移入应用设置。\r\n行程页支持手动同步云端月报，显示请求状态并在进入页面时刷新。\r\n高德 10009 提示明确区分 Android 与 Web 服务 Key。\r\n桌面入口换成白昼、午夜、银灰三款鲸鱼图标，通知栏鲸鱼扩大。\r\n登录后隐藏账号表单，账户底部提供红色退出登录按钮。\r\n每日签到和预约充电移入首页卡片，修复隐藏区域被样式重新显示。\r\n设置中的版本说明展示本次更新明细。"
+  "changelog": "恢复原大肥鱼桌面图标；临时下车与预约充电统一图标、排版和箭头。\r\n车控栏统一鼠标和触屏拖动，拖动时即时跟随，松手后吸附分页。\r\n签到日历接入真实本机签到账目，区分已签到、失败和无记录。\r\n地图保存 Key 与同意状态，有效配置后再次查看直接加载。\r\n安装包改放在既有公开发布仓库，1179 起下载无需 GitHub 登录；旧版需覆盖迁移一次。\r\n行程轨迹接入高德 Android SDK，Android Key 独立保存；加入不写入行程的地图试用入口。\r\n下拉刷新改为画面跟手、松手触发和回弹，页面进入加入轻量动效，支持减少动态效果。\r\n控车栏支持鼠标直接拖动，移动取消长按，拖动结束不发送控车指令。\r\n定位标记改为小号蓝色箭头，温度、每日行程及蓝牙判定曲线增加分档颜色。\r\n签到改为月历展示日期，签到结果仍以签到记录为准，临时下车和预约充电同排，预约设置点击展开。\r\n账号页移除蓝牙钥匙登录卡片，钥匙管理和纯云端指令设置统一移入应用设置。\r\n行程页支持手动同步云端月报，显示请求状态并在进入页面时刷新。\r\n高德 10009 提示明确区分 Android 与 Web 服务 Key。\r\n桌面入口换成白昼、午夜、银灰三款鲸鱼图标，通知栏鲸鱼扩大。\r\n登录后隐藏账号表单，账户底部提供红色退出登录按钮。\r\n每日签到和预约充电移入首页卡片，修复隐藏区域被样式重新显示。\r\n设置中的版本说明展示本次更新明细。"
 }
